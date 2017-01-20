@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * Slack: k9005 / github: k9005
 * Versionumero 0.0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
