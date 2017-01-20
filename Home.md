@@ -7,12 +7,12 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](https://openclipart.org/image/300px/svg_to_png/38449/58294main-The.Brain.in.Space-page-111-experiment-3d-2.png&disposition=attachment)
+![](https://s-media-cache-ak0.pinimg.com/736x/6b/c5/37/6bc537a241ffc746acb7d2180d2253d8.jpg)
 
 
 ### Tiedot
 
-* Nimimerkki
+* Slack: k9005 / github: k9005
 * Versionumero X.Y.Z
 * [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
 
