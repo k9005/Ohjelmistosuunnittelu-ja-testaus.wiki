@@ -12,7 +12,7 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Slack: k9005 / github: k9005
+* Slack: laramo / github: k9005
 * Versionumero 0.0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
