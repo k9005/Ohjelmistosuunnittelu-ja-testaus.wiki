@@ -13,8 +13,8 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * Slack: k9005 / github: k9005
-* Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
+* Versionumero 0.0.1
+* [Linkki vaatimusmäärittelyyn]()
 
 
 
