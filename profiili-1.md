@@ -4,17 +4,14 @@
 
   * Miss Mari Muranen
   * Mari on 28 vuotias opettaja. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+  * Mari on työstänyt opinnäytetyö arviointeja muutaman vuoden ja on kyllästynyt paperin määrään pöydällä. Hän toivoisi että arvioinnit voisi tehdä fiksummin sähköisesti. 
 
-  * Arvo: Uskalikot, vaikuttajat
+  * Arvo: Tehokkuus, vaikuttajat
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Tuotteen hyödyntäjä
 
 ### Välineet ja vehkeet:
 
