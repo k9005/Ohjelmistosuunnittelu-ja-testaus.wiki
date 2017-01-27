@@ -38,9 +38,12 @@
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-[Profiili 1](profiili-1)
-[Profiili 2](profiili-2)
-[Profiili 3](profiili-3)
+
+###[Profiili 1](profiili-1)
+
+###[Profiili 2](profiili-2)
+
+###[Profiili 3](profiili-3)
 
 
 ## Sidosryhmäkuva (Stakeholder map)
