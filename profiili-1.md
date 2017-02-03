@@ -1,6 +1,6 @@
 # Persoona 1
 
-![](https://openclipart.org/download/271626/LingerieModelLightBlondeRed.svg)
+![](https://openclipart.org/download/271626/LingerieModelLightBlondeRed.svg = 100x100)
 
   * Miss Mari Muranen
   * Mari on 28 vuotias opettaja. 
