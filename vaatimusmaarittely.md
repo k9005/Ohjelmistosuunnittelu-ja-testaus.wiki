@@ -51,7 +51,7 @@
 
 
 ## Asiakaspolku (Customer Journey)
-
+![Asiakaspolku](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/blob/master/jorneymap.png)
 
 
 
