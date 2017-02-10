@@ -67,9 +67,9 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Sivuston mielekäs ulkonäkö | Desing | Suunnittelija/ohjelmoija | 
+| GENREQ002 | Sivuston helppo käyttöisyys | Desing | Sunnittelija/ohjelmoija | 
+| GENREQ003 | Sopiva värimaailma | Desing | Suunnittelija/ohjelmoija | 
 | GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
@@ -86,9 +86,9 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Selain tuki yleisimmillä alustoilla | Ohjelmointi | Ohjelmoija | 
+| REQ002 | Käyttöliittymän helppoisuus | Ohjelmointi | Ohjelmoija | 
+| REQ003 | Sisäänpääsy vain kirjautumisella |  |  | 
 | REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
