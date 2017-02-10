@@ -70,8 +70,8 @@
 | GENREQ001 | Sivuston mielekäs ulkonäkö | Desing | Suunnittelija/ohjelmoija | 
 | GENREQ002 | Sivuston helppo käyttöisyys | Desing | Sunnittelija/ohjelmoija | 
 | GENREQ003 | Sopiva värimaailma | Desing | Suunnittelija/ohjelmoija | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ004 | Asiakkaalla pääsy vain omaan osioon | Mikä osa-alue | Kuka vastaa | 
+| GENREQ005 | Vastaavalla opettajalla pääsy kaikkiin osioihin | Mikä osa-alue | Kuka vastaa | 
 
 
 
@@ -102,8 +102,8 @@
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Lyhyet vasteajat | Suorituskyky | Server | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Kevyt ja kompakti koodi | Suorituskyky | Kuka vastaa | 
+
 
 ### Luotettavuus?
 
@@ -122,12 +122,9 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Sisään pääsy vain kirjautumalla | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Sisäänpääsy vain kirjautumalla | Tietoturva | Kuka vastaa | 
+| REQ00x | Mahdollisuus uusia kirjautumis tunnukset | Tietoturva | Kuka vastaa | 
+
 
 ### Käytettävyys
 
@@ -136,7 +133,7 @@
 |:-:|:-:|:-:|:-:|
 | REQ00x | Toimivuus yleisimmillä selaimilla | Käytettävyys | Ohjelmoija | 
 | REQ00x | Skaalautuva käyttöliittymä | Käytettävyys | Ohjelmoija | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Käyttöliittymässä helppo navigoida | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
