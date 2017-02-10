@@ -124,6 +124,8 @@
 |:-:|:-:|:-:|:-:|
 | REQ00x | Yhteys ainoastaan https:llä | Tietoturva | Kuka vastaa | 
 | REQ00x | Kirjautumisyritys rajoitus | Tietoturva | Kuka vastaa | 
+| REQ00x | Palvelimen palvelunestohyökkäys-esto | Tietoturva | Kuka vastaa | 
+
 
 
 ### Käytettävyys
