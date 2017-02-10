@@ -86,9 +86,9 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Selain tuki yleisimmillä alustoilla | Ohjelmointi | Ohjelmoija | 
+| REQ001 | Help tekstipaketti | Ohjelmointi | Ohjelmoija | 
 | REQ002 | Käyttöliittymän helppoisuus | Ohjelmointi | Ohjelmoija | 
-| REQ003 | Sisäänpääsy vain kirjautumisella |  |  | 
+| REQ003 | Tallennus mahdollisuus |  |  | 
 | REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
@@ -101,7 +101,7 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Lyhyet vasteajat | Suorituskyky | Server | 
 | REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 | REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 
@@ -122,7 +122,7 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Sisään pääsy vain kirjautumalla | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
@@ -134,8 +134,8 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Toimivuus yleisimmillä selaimilla | Käytettävyys | Ohjelmoija | 
+| REQ00x | Skaalautuva käyttöliittymä | Käytettävyys | Ohjelmoija | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
