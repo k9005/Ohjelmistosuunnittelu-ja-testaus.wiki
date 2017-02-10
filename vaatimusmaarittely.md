@@ -67,11 +67,11 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Sivuston mielekäs ulkonäkö | Desing | Suunnittelija/ohjelmoija | 
-| GENREQ002 | Sivuston helppo käyttöisyys | Desing | Sunnittelija/ohjelmoija | 
-| GENREQ003 | | Desing | Suunnittelija/ohjelmoija | 
-| GENREQ004 | Asiakkaalla pääsy vain omaan arviointi osioon | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vastaavalla opettajalla pääsy kaikkiin arviointi osioihin | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Sivuston mielekäs ulkonäkö | Ulkoasu | Suunnittelija/ohjelmoija | 
+| GENREQ002 | Sivuston helppo käyttöisyys | Käyttöliittymä | Sunnittelija/ohjelmoija | 
+| GENREQ003 | Tunnuskoodien jakelu | Kirjautuminen | Ylläpito | 
+| GENREQ004 | Asiakkaalla pääsy vain omaan arviointi osioon | Kirjautuminen | Ylläpito | 
+| GENREQ005 | Vastaavalla opettajalla pääsy kaikkiin arviointi osioihin | Kirjautuminen | Ylläpitö | 
 
 
 
@@ -86,11 +86,11 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Ohjeet aloitussivu | Ohjelmointi | Ohjelmoija | 
-| REQ002 | navigointipalkki | Ohjelmointi | Ohjelmoija | 
-| REQ003 | Tallennus mahdollisuus |  |  | 
-| REQ004 | Valmiin raportin lähetys | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Raportin keskeytys ja nollaaminen | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Ohjeet aloitussivu | Sivusto | Ohjelmoija | 
+| REQ002 | navigointipalkki | Käyttöliittymä | Ohjelmoija | 
+| REQ003 | Tallennus mahdollisuus | Käyttöliittymä | Ohjelmoija | 
+| REQ004 | Valmiin raportin lähetys | Käyttöliittymä | Ohjelmoija | 
+| REQ005 | Raportin keskeytys ja nollaaminen | käyttöliittymä | Ohjelmoija | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -101,8 +101,8 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Lyhyet vasteajat | Suorituskyky | Server | 
-| REQ00x | Kevyt ja kompakti koodi | Suorituskyky | Kuka vastaa | 
+| REQ00x | Lyhyet vasteajat | Suorituskyky | Server/ohjelmoija | 
+| REQ00x | Kevyt ja kompakti koodi | Suorituskyky | Ohjelmoija | 
 
 
 ### Luotettavuus?
@@ -112,7 +112,7 @@
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Automaattinen varmuuskopiointi | Luotettavuus | Server | 
-| REQ00x | Sisäänpääsy vain kirjautumalla | Luotettavuus | Kuka vastaa | 
+| REQ00x | Sisäänpääsy vain kirjautumalla | Luotettavuus | Ohjelmoija | 
 
 
 
@@ -122,9 +122,9 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Yhteys ainoastaan https:llä | Tietoturva | Kuka vastaa | 
-| REQ00x | Kirjautumisyritys rajoitus | Tietoturva | Kuka vastaa | 
-| REQ00x | Palvelimen palvelunestohyökkäys-esto | Tietoturva | Kuka vastaa | 
+| REQ00x | Yhteys ainoastaan https:llä | Tietoturva | ServerAdmin | 
+| REQ00x | Kirjautumisyritys rajoitus | Tietoturva | Ohjelmoija | 
+| REQ00x | Palvelimen palvelunestohyökkäysesto | Tietoturva | ServerAdmin | 
 
 
 
@@ -135,9 +135,9 @@
 |:-:|:-:|:-:|:-:|
 | REQ00x | Toimivuus yleisimmillä selaimilla | Käytettävyys | Ohjelmoija | 
 | REQ00x | Skaalautuva käyttöliittymä | Käytettävyys | Ohjelmoija | 
-| REQ00x | Käyttöliittymässä helppo navigoida | Käytettävyys | Kuka vastaa | 
-| REQ00x | Värimaailma neutraali ja selkeä | Käytettävyys | Kuka vastaa | 
-| REQ00x | Päivitettävyys | Käytettävyys | Kuka vastaa | 
+| REQ00x | Käyttöliittymässä helppo navigoida | Käytettävyys | Ohjelmoija | 
+| REQ00x | Värimaailma neutraali ja selkeä | Käytettävyys | Ohjelmoija | 
+| REQ00x | Päivitettävyys | Käytettävyys | Ylläpitäjä | 
 
 
 ## Palvelu MockUp-prototyyppi
