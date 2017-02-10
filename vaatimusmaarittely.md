@@ -69,9 +69,9 @@
 |:-:|:-:|:-:|:-:|
 | GENREQ001 | Sivuston mielekäs ulkonäkö | Desing | Suunnittelija/ohjelmoija | 
 | GENREQ002 | Sivuston helppo käyttöisyys | Desing | Sunnittelija/ohjelmoija | 
-| GENREQ003 | Sopiva värimaailma | Desing | Suunnittelija/ohjelmoija | 
-| GENREQ004 | Asiakkaalla pääsy vain omaan osioon | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vastaavalla opettajalla pääsy kaikkiin osioihin | Mikä osa-alue | Kuka vastaa | 
+| GENREQ003 | | Desing | Suunnittelija/ohjelmoija | 
+| GENREQ004 | Asiakkaalla pääsy vain omaan arviointi osioon | Mikä osa-alue | Kuka vastaa | 
+| GENREQ005 | Vastaavalla opettajalla pääsy kaikkiin arviointi osioihin | Mikä osa-alue | Kuka vastaa | 
 
 
 
@@ -86,11 +86,11 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Help tekstipaketti | Ohjelmointi | Ohjelmoija | 
-| REQ002 | Käyttöliittymän helppoisuus | Ohjelmointi | Ohjelmoija | 
+| REQ001 | Ohjeet aloitussivu | Ohjelmointi | Ohjelmoija | 
+| REQ002 | navigointipalkki | Ohjelmointi | Ohjelmoija | 
 | REQ003 | Tallennus mahdollisuus |  |  | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ004 | Valmiin raportin lähetys | Mikä osa-alue | Kuka vastaa | 
+| REQ005 | Raportin keskeytys ja nollaaminen | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -111,9 +111,9 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | Automaattinen varmuuskopiointi | Luotettavuus | Server | 
+| REQ00x | Sisäänpääsy vain kirjautumalla | Luotettavuus | Kuka vastaa | 
+
 
 
 ### Tietoturva?
@@ -122,8 +122,8 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Sisäänpääsy vain kirjautumalla | Tietoturva | Kuka vastaa | 
-| REQ00x | Mahdollisuus uusia kirjautumis tunnukset | Tietoturva | Kuka vastaa | 
+| REQ00x | Yhteys ainoastaan https:llä | Tietoturva | Kuka vastaa | 
+| REQ00x | Kirjautumisyritys rajoitus | Tietoturva | Kuka vastaa | 
 
 
 ### Käytettävyys
@@ -134,8 +134,8 @@
 | REQ00x | Toimivuus yleisimmillä selaimilla | Käytettävyys | Ohjelmoija | 
 | REQ00x | Skaalautuva käyttöliittymä | Käytettävyys | Ohjelmoija | 
 | REQ00x | Käyttöliittymässä helppo navigoida | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Värimaailma neutraali ja selkeä | Käytettävyys | Kuka vastaa | 
+| REQ00x | Päivitettävyys | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
