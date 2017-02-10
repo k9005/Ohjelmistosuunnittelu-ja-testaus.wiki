@@ -45,6 +45,12 @@
 
 ###[Profiili 3](profiili-3)
 
+###[Profiili 4](profiili-4)
+
+###[Profiili 5](profiili-5)
+
+###[Profiili 6](profiili-6)
+
 
 ## Sidosryhmäkuva (Stakeholder map)
 ![sidosryhmäkuva](https://i.imgur.com/NMEEmD7.png)
