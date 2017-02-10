@@ -10,6 +10,6 @@
 
 
 ### Ryhmä/segmentti:
-
+Opettaja
 Tuotteen vastustaja
 
