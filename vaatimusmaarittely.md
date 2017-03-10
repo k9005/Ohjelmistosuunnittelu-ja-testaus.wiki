@@ -81,8 +81,8 @@
 
 | Käyttötapaus | Linkki |
 |:-:|:-:|
-| Käyttötapaus Henkilöiden lisääminen arviointi sivustolle | [Use Case 1](Use Case 1) |
-| Käyttötapaus Kirjautuminen arviointi sivustolle | [Use Case 2](Use Case 2) |
+| Henkilöiden lisääminen arviointi sivustolle | [Use Case 1](Use Case 1) |
+| Kirjautuminen arviointi sivustolle | [Use Case 2](Use Case 2) |
 
 
 
