@@ -10,5 +10,5 @@
 
 
 ### Ryhmä/segmentti:
-Tilaaja
+Opinnäytetyön tilaaja,
 Tuotteen käyttäjä
