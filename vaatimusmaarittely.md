@@ -148,7 +148,7 @@
 
 ## Palvelu MockUp-prototyyppi
 
-[Mockup-prototyyppi sivusta](https://ninjamock.com/Designer/Workplace/5560405/CopyofPage2)
+[Mockup-prototyyppi sivusta](https://ninjastorage.blob.core.windows.net/html/7JHWJ/index.html#60c77c61-57e3-69e2-6bb8-ac84d86a27d3)
 
 
 
