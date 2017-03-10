@@ -79,10 +79,10 @@
 *Tekstiä mitä kuvassa tapahtuu*
 ![](http://i.imgur.com/lcSWJGS.jpg)
 
-| Käyttötapaus | Linkki | Muuta |
-|:-:|:-:|:-:|
-| Käyttötapaus LOREM IPSUM1 | [Use Case 1](Use Case 1) | - |
-| Käyttötapaus LOREM IPSUM2 | [Use Case 2](Use Case 2) | - |
+| Käyttötapaus | Linkki |
+|:-:|:-:|
+| Käyttötapaus Henkilöiden lisääminen arviointi sivustolle | [Use Case 1](Use Case 1) |
+| Käyttötapaus Kirjautuminen arviointi sivustolle | [Use Case 2](Use Case 2) |
 
 
 
