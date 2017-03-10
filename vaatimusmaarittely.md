@@ -81,8 +81,8 @@
 
 | Käyttötapaus | Linkki | Muuta |
 |:-:|:-:|:-:|
-| Käyttötapaus LOREM IPSUM1 | [Use Case 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
-| Käyttötapaus LOREM IPSUM2 | [Use Case 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
+| Käyttötapaus LOREM IPSUM1 | [Use Case 1](Use Case 1) | - |
+| Käyttötapaus LOREM IPSUM2 | [Use Case 2](Use Case 2) | - |
 
 
 
