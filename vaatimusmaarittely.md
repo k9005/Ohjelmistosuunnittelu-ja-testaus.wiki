@@ -77,7 +77,7 @@
 
 ## Yleiset käyttötapaukset (General Use Cases)
 *Tekstiä mitä kuvassa tapahtuu*
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/UseCase%20-%20Imgur.png)
+![](http://imgur.com/lcSWJGS)
 
 | Käyttötapaus | Linkki | Muuta |
 |:-:|:-:|:-:|
