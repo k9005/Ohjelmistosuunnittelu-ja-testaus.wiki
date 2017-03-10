@@ -77,7 +77,7 @@
 
 ## Yleiset käyttötapaukset (General Use Cases)
 *Tekstiä mitä kuvassa tapahtuu*
-![]([Imgur](http://i.imgur.com/lcSWJGS.jpg))
+![](http://i.imgur.com/lcSWJGS.jpg)
 
 | Käyttötapaus | Linkki | Muuta |
 |:-:|:-:|:-:|
