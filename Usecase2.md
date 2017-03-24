@@ -2,12 +2,6 @@
 
 Käyttäjä kirjautuu sisään saamillaan tunnuksilla..
 
-## Kuva
-
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
-
-
-
 
 ### Laatija	Tekijä.
 
