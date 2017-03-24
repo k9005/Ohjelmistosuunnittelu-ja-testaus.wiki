@@ -9,7 +9,7 @@
 * [Asiakaspolku](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
-* [Yleiset ei-toiminnalliset vaatimukset]()
+* [Yleiset ei-toiminnalliset vaatimukset](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Palvelu MockUp]()
 * [Touchpoint]()
 * [Tärkeimmät ominaisuudet]()
