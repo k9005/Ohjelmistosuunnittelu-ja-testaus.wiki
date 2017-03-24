@@ -20,17 +20,15 @@ Jos joku arviojista "perseilee" tai ei muuten tee arviointia, voi koulutusvastaa
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee linkin arvioitavaan opinnäytetyöhön sivulla.
-* Työ avautuu sivustoon oikeassa muodossa.
+* Koulutusvastaava navigoi työhön missä haluaa tehdä muutoksia.
+* Jos arvioijaa vaihdetaan, vanhalta evätään pääsy työhön.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* 
-* 
+* Vanhalta häviää pääsy työhön ja uusi saa pääsyn.
 
-### Ominaisuuteen liittyvät rajaukset
 
-* Avaamiseen ei tarvita tiedostonkäsittely ohjelmia
+
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
