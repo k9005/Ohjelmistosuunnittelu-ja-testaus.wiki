@@ -15,7 +15,7 @@ Kaikki arvioitavat työt löytyvät lukukelpoisena arviointi sivustolta.
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-
+![mockup](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/blob/master/ominaisuus1mockup.jpg)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
@@ -25,8 +25,8 @@ Kaikki arvioitavat työt löytyvät lukukelpoisena arviointi sivustolta.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* 
-* 
+* Sivu lataa työn kokonaan ennen näyttämistä.
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
