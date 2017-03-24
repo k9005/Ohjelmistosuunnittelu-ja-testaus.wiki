@@ -9,11 +9,11 @@ Käyttäjä kirjautuu sisään saamillaan tunnuksilla..
 
 
 
-###Laatija	Tekijä.
+### Laatija	Tekijä.
 
-  * 10.3.2017 / Versio	1
+  * 24.3.2017 / Versio	1
   * Kirjautuminen palveluun.
-  * Tunnusten luonti.
+
 	
 ### Käyttäjäroolit	
 
@@ -23,34 +23,34 @@ Käyttäjä kirjautuu sisään saamillaan tunnuksilla..
 
 ### Esitiedot/ehdot	
 
-  * Ylläpito kirjautuu järjestelmään sisään. Ylläpito lähettää asiakkaan antamaan sähköpostiin tunnukset, jotka toimivat arviointi sivustolla ylläpidon antaman ajan verran.
+  * Käyttäjä siirtyy arviointi sivustolle kirjautumis kohtaan.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Ylläpito kirjautuu sisään.
-  * 2	Ylläpito siirtyy lisää arvioija kohtaan, lisää sähköpostin, oikeudet ja tunnusten voimassaolo ajan.
-  * 3	Järjestelmä lähettää sähköpostiin(toimii myös tunnuksena) salasanan ja linkin, mistä sivustolle voi kirjautua.
-  * 4	
-  * 5	
+  * 1	Käyttäjä kirjoittaa sähköpostinsa ja annetun salasanan.
+  * 2	Käyttäjä painaa kirjautumispainiketta.
+  * 3	Järjestelmä ilmoittaa kirjautumisen onnistumisesta tai epäonnistumisesta.
+
 
 ### Poikkeukset
  
-   * P1	Ylläpito lisää virheellisen sähköpostin, järjestelmä ilmoittaa siitä ja tunnus mitätöidään välittömästi.
-   * P2 Sähköpostiin tulleesta linkistä ei kirjauduta tietyn ajan sisällä, tunnukset vanhenevat. 
+   * P1	Käyttäjä kirjoittaa virheellisen tunnuksen tai salananan, järjestelmä ilmoittaa siitä.
+   * P2 Käyttäjä kirjautuu sisään vanhentuneilla tunnuksilla, järjestelmä ilmoittaa siitä. 
+   * P3 Ensimmäisen kirjautumisen jälkeen on mahdollista vaihtaa salasana.
 
 
 	
 ### Lopputulos	
 
-Ylläpidolle lähetetään vahvistus, että käyttäjä on ottanut tunnuksensa käyttöön.
-Muut vaatimukset 
-v1 Tunnukset tulee ottaa käyttöön viikon sisällä asiakkaan lisäämisestä.
-v2 Asiakkaalla tulee olla voimassa oleva sähköposti tunnusten lisäämistä varten.
+Ylläpito näkee milloin viimeksi asiakas on kirjautunut palveluun.
+# Muut vaatimukset 
+v1 Tunnukset tulee ottaa käyttöön viikon sisällä sähköpostin saapumisesta.
+
 
 
 ### Käyttötiheys	
 
-Käyttäjiä voi lisätä rajattomasti
+Kirjautumisia voi tehdä loputtomasti aktiivisilla tunnuksilla.
 
-### Muuta	
+
 
