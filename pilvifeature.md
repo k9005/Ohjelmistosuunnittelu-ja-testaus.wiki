@@ -1,4 +1,4 @@
-# Ominaisuus Opinnäytetöiden löytyminen
+# Ominaisuus Opinnäytetöiden löytyminen sivustolta
 
 * Ominaisuuden vastuuhenkilö: Makke Mokke
 * Status (Ehdotus/Hyväksytty/Hylätty)
@@ -6,13 +6,6 @@
 ### Kuvaus
 
 Kaikki arvioitavat työt löytyvät lukukelpoisena arviointi sivustolta.
-
-
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
