@@ -5,7 +5,7 @@
 
 * [Asiakastarina](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
-* [Sidosryhmäkuva]()
+* [Sidosryhmäkuva](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
