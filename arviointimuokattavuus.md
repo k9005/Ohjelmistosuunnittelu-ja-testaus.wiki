@@ -1,4 +1,4 @@
-# Ominaisuus Arviointien poistaminen ja lisäys
+# Ominaisuus Arviointien/arvioijien poistaminen ja lisäys
 
 * Ominaisuuden vastuuhenkilö: Makke Mokke
 * Status (Ehdotus/Hyväksytty/Hylätty)
