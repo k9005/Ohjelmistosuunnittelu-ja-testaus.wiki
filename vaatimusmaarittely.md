@@ -48,7 +48,7 @@ Paperien pyörittely ja niiden kanssa sähläys alkoi olemaan liian vaivalloista
 
 ### [Profiili 5](profiili-5)
 
-###[Profiili 6](profiili-6)
+### [Profiili 6](profiili-6)
 
 
 ## Sidosryhmäkuva (Stakeholder map)
@@ -80,8 +80,8 @@ Paperien pyörittely ja niiden kanssa sähläys alkoi olemaan liian vaivalloista
 
 | Käyttötapaus | Linkki |
 |:-:|:-:|
-| Henkilöiden lisääminen arviointi sivustolle | [Use Case 1] |
-| Kirjautuminen arviointi sivustolle | [Use Case 2] |
+| Henkilöiden lisääminen arviointi sivustolle |[Use Case 1]|
+| Kirjautuminen arviointi sivustolle |[Use Case 2]|
 
 
 
