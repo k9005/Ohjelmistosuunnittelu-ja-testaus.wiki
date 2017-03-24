@@ -156,12 +156,11 @@ Opinnäytetyön tekijän näkökulmasta.
 
 
 
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
-| [Töiden löytyminen palvelusta](pilvifeature) | | |
-| [Arviointien lisäys/poisto](arviointimuokattavuus) | | |
-| [Ominaisuus 3]() | | |
-
+| Ominaisuus | 
+| :-: |
+| [Töiden löytyminen palvelusta](pilvifeature) |
+| [Arviointien lisäys/poisto](arviointimuokattavuus) |
+| [Navigointi](Navifeature) |
 
 ## Julkaisun suunnitelma
 
