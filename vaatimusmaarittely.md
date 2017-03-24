@@ -18,24 +18,23 @@
 * [Lähteet]()
 
 ## Johdatus
-
-
+Tässä vaatimusmäärittelyssä käydään läpi sähköistä vaihtoehtoa opinnäytetöiden arvioimiseen. Paperiarviointi on nykyään hyvin työläs ja vaikea kontrolloida koulutusvastaavan puolelta. Sähköinen palvelu tekee arvioimisesta helpompaa ja yksinkertaisempaa, sekä arviointien valvonta ja säilöminen on vaivatonta ja suoraviivaisempaa. 
 
 
 ### Palvelukuvaus
-
+Palvelu on netissä toimiva itsenäinen sivusto, minne vastuuopettaja lisää arvioitavat opinnäytetyöt. Arvioijat kirjautuvat sivustolle ja arvioivat työt, joihin heillä on pääsy arviointiin. Tarkoitus on nopeuttaa ja helpottaa arviointi tapahtumaa kokonaisuutena.
 
 
 ### Vaatimusmäärittelytyön tilaaja
-
+Kyberturvallisuuden koulutusvastaava Karo Saharinen.
 
 
 ### Vaatimusmäärittelyn toimittaja
-
+Tieto- ja viestintäliikenteen oppilas Lauri Rämö.
 
 
 ## Asiakastarina
-
+Paperien pyörittely ja niiden kanssa sähläys alkoi olemaan liian vaivalloista ja asialle on saatava muutos. Sähköinen versio papereista olisi paikallaan, nyt siitä vaan pitäisi saada toimivan oloinen malli.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
