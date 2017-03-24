@@ -11,6 +11,7 @@
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
+* [Touchpoint kuva] ()
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
@@ -149,7 +150,8 @@ Paperien pyörittely ja niiden kanssa sähläys alkoi olemaan liian vaivalloista
 
 [Mockup-prototyyppi sivusta](https://ninjastorage.blob.core.windows.net/html/7JHWJ/index.html#60c77c61-57e3-69e2-6bb8-ac84d86a27d3)
 
-
+## Touchpoint kuva
+![https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/blob/master/Untitled%20Diagram.jpg]
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
