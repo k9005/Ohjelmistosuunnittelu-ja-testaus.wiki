@@ -11,7 +11,7 @@
 * [Yleiset toiminnalliset vaatimukset](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Palvelu MockUp](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#palvelu-mockup-prototyyppi)
-* [Touchpoint]()
+* [Touchpoint](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/vaatimusmaarittely#touchpoint-kuva)
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
