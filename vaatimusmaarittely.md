@@ -81,7 +81,7 @@ Paperien pyörittely ja niiden kanssa sähläys alkoi olemaan liian vaivalloista
 | Käyttötapaus | Linkki |
 |:-:|:-:|
 | Henkilöiden lisääminen arviointi sivustolle |(Use Case 1)|
-| Kirjautuminen arviointi sivustolle |(Usecase)|
+| Kirjautuminen arviointi sivustolle |[Profiili 6](profiili-6)|
 
 
 
