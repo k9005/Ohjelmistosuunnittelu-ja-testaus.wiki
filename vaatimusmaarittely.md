@@ -38,15 +38,15 @@ Paperien pyörittely ja niiden kanssa sähläys alkoi olemaan liian vaivalloista
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-###[Profiili 1](profiili-1)
+### [Profiili 1](profiili-1)
 
-###[Profiili 2](profiili-2)
+### [Profiili 2](profiili-2)
 
-###[Profiili 3](profiili-3)
+### [Profiili 3](profiili-3)
 
-###[Profiili 4](profiili-4)
+### [Profiili 4](profiili-4)
 
-###[Profiili 5](profiili-5)
+### [Profiili 5](profiili-5)
 
 ###[Profiili 6](profiili-6)
 
@@ -80,8 +80,8 @@ Paperien pyörittely ja niiden kanssa sähläys alkoi olemaan liian vaivalloista
 
 | Käyttötapaus | Linkki |
 |:-:|:-:|
-| Henkilöiden lisääminen arviointi sivustolle | [Use Case 1](Use Case 1) |
-| Kirjautuminen arviointi sivustolle | [Use Case 2](Use Case 2) |
+| Henkilöiden lisääminen arviointi sivustolle | [Use Case 1] |
+| Kirjautuminen arviointi sivustolle | [Use Case 2] |
 
 
 
