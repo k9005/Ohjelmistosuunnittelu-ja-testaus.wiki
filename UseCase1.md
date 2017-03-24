@@ -9,7 +9,7 @@ Ylläpitäjä lisää käyttäjiä ja lähettää tunnukset, jotta he voivat kir
 
 
 
-###Laatija	Tekijä.
+### Laatija	Tekijä.
 
   * 10.3.2017 / Versio	1
   * Käyttäjä tunnusten jakaminen käyttäjille.
@@ -30,8 +30,7 @@ Ylläpitäjä lisää käyttäjiä ja lähettää tunnukset, jotta he voivat kir
   * 1	Ylläpito kirjautuu sisään.
   * 2	Ylläpito siirtyy lisää arvioija kohtaan, lisää sähköpostin, oikeudet ja tunnusten voimassaolo ajan.
   * 3	Järjestelmä lähettää sähköpostiin(toimii myös tunnuksena) salasanan ja linkin, mistä sivustolle voi kirjautua.
-  * 4	
-  * 5	
+
 
 ### Poikkeukset
  
@@ -50,7 +49,6 @@ v2 Asiakkaalla tulee olla voimassa oleva sähköposti tunnusten lisäämistä va
 
 ### Käyttötiheys	
 
-Käyttäjiä voi lisätä rajattomasti
+Käyttäjiä voi lisätä rajattomasti.
 
-### Muuta	
 
