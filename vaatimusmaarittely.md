@@ -107,8 +107,8 @@ Opinnäytetyön tekijän näkökulmasta.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Lyhyet vasteajat | Suorituskyky | Server/ohjelmoija | 
-| REQ00x | Kevyt ja kompakti koodi | Suorituskyky | Ohjelmoija | 
+| REQ006 | Lyhyet vasteajat | Suorituskyky | Server/ohjelmoija | 
+| REQ007 | Kevyt ja kompakti koodi | Suorituskyky | Ohjelmoija | 
 
 
 ### Luotettavuus?
@@ -117,8 +117,8 @@ Opinnäytetyön tekijän näkökulmasta.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Automaattinen varmuuskopiointi | Luotettavuus | Server | 
-| REQ00x | Sisäänpääsy vain kirjautumalla | Luotettavuus | Ohjelmoija | 
+| REQ008 | Automaattinen varmuuskopiointi | Luotettavuus | Server | 
+| REQ009 | Sisäänpääsy vain kirjautumalla | Luotettavuus | Ohjelmoija | 
 
 
 
@@ -128,9 +128,9 @@ Opinnäytetyön tekijän näkökulmasta.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Yhteys ainoastaan https:llä | Tietoturva | ServerAdmin | 
-| REQ00x | Kirjautumisyritys rajoitus | Tietoturva | Ohjelmoija | 
-| REQ00x | Palvelimen palvelunestohyökkäysesto | Tietoturva | ServerAdmin | 
+| REQ010 | Yhteys ainoastaan https:llä | Tietoturva | ServerAdmin | 
+| REQ011 | Kirjautumisyritys rajoitus | Tietoturva | Ohjelmoija | 
+| REQ012 | Palvelimen palvelunestohyökkäysesto | Tietoturva | ServerAdmin | 
 
 
 
@@ -139,11 +139,11 @@ Opinnäytetyön tekijän näkökulmasta.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Toimivuus yleisimmillä selaimilla | Käytettävyys | Ohjelmoija | 
-| REQ00x | Skaalautuva käyttöliittymä | Käytettävyys | Ohjelmoija | 
-| REQ00x | Käyttöliittymässä helppo navigoida | Käytettävyys | Ohjelmoija | 
-| REQ00x | Värimaailma neutraali ja selkeä | Käytettävyys | Ohjelmoija | 
-| REQ00x | Päivitettävyys | Käytettävyys | Ylläpitäjä | 
+| REQ013 | Toimivuus yleisimmillä selaimilla | Käytettävyys | Ohjelmoija | 
+| REQ014 | Skaalautuva käyttöliittymä | Käytettävyys | Ohjelmoija | 
+| REQ015 | Käyttöliittymässä helppo navigoida | Käytettävyys | Ohjelmoija | 
+| REQ016 | Värimaailma neutraali ja selkeä | Käytettävyys | Ohjelmoija | 
+| REQ017 | Päivitettävyys | Käytettävyys | Ylläpitäjä | 
 
 
 ## Palvelu MockUp-prototyyppi
