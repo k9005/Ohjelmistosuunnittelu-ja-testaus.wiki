@@ -39,7 +39,7 @@ Kaikki arvioitavat työt löytyvät lukukelpoisena arviointi sivustolta.
 |:-: | :-:|:-:|
 | [Testitapaus 1](Testitapaus1)   | Työn avaaminen toimii | Luoja
 | [Testitapaus 2](Testitapaus2)   | Avaaminen ei vaadi erillistä ohjelmaa | Luoja
-| [Testitapaus 3](Testitapaus3)   | Luoja |
+
 
 
 
