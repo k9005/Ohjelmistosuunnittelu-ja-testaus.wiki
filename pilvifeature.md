@@ -20,7 +20,7 @@ Kaikki arvioitavat työt löytyvät lukukelpoisena arviointi sivustolta.
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee linkin arvioitavaan opinnäytetyöhön sivulla.
+* Käyttäjä näkee linkin arvioitavaan opinnäytetyöhön sivulla, mikä avaa työn auki.
 * Työ avautuu sivustoon oikeassa muodossa.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
