@@ -14,7 +14,7 @@ Varmistetaan opinnäytetyön tekstiversion avautuminen arviointi palvelussa.
 
 ### Lähde testille
 
-Testi on suunniteltu Pilvifeaturen(https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/pilvifeature) vaatimuksen perusteella.
+Testi on suunniteltu [Pilvifeaturen](https://github.com/k9005/Ohjelmistosuunnittelu-ja-testaus/wiki/pilvifeature) vaatimuksen perusteella.
 
 * Käyttäjä näkee linkin arvioitavaan opinnäytetyöhön sivulla, mikä avaa työn auki.
 
