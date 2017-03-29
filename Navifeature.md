@@ -37,7 +37,8 @@ Sivustolla on helppo navigoida ja löytää töitä sekä arviointeja ja muita o
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1]()   |  |
+| [Testitapaus 3](testitapaus3)   | Linkkien ja painikkeiden toimivuus | Luoja
+| [Testitapaus 4](testitapaus4)   | Käyttäjän ja ylläpitäjän näkymät | Luoja
 
 
 
