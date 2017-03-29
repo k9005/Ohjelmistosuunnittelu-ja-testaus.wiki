@@ -26,11 +26,11 @@ Testi on suunniteltu [Pilvifeaturen](https://github.com/k9005/Ohjelmistosuunnitt
 ### Testiaskeleet (Test Steps)
 
 
-Askel ja odotettu tulos
-
- 1. Klikkaa opinnäytetyön avaus linkkiä. 
- 2. Uusi sivu/välisivu aukeaa.
- 3. Opinnäytetyö näkyy tulleella sivulla, selaimen tukemalla formaatilla. 
+| Askel | Odotettu tulos  | 
+|:-: | :-:|
+|  1. Klikkaa opinnäytetyön avaus linkkiä  | Linkki toimii ja uusi sivu aukeaa | 
+|  2. Uusi sivu/välisivu aukeaa | Opinnäytetyö näkyy sivulla | 
+|  3. Opinnäytetyö näkyy tulleella sivulla, selaimen tukemalla formaatilla | Selain ei ole pyytänyt mitään ohjelmaa | 
  
 
 
