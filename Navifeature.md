@@ -22,7 +22,7 @@ Sivustolla on helppo navigoida ja löytää töitä sekä arviointeja ja muita o
 
 * Etusivulla on selkeät ohjeet miten eri asioita tehdään.
 * Ulkonäkö ja muotoilu on tehty helposti havaittavaksi.
-* Jokainen linkki ja painike toimii niinkuin pitää.
+* Jokainen linkki ja painike toimii niinkuin on tarkoitus.
 
 
 
