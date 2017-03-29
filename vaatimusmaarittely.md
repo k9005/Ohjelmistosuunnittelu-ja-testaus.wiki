@@ -67,11 +67,11 @@ Opinnäytetyön tekijän näkökulmasta.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Sivuston mielekäs ulkonäkö | Ulkoasu | Suunnittelija/ohjelmoija | 
-| GENREQ002 | Sivuston helppo käyttöisyys | Käyttöliittymä | Sunnittelija/ohjelmoija | 
-| GENREQ003 | Tunnuskoodien jakelu | Kirjautuminen | Ylläpito | 
-| GENREQ004 | Asiakkaalla pääsy vain omaan arviointi osioon | Kirjautuminen | Ylläpito | 
-| GENREQ005 | Vastaavalla opettajalla pääsy kaikkiin arviointi osioihin | Kirjautuminen | Ylläpitö | 
+| GENE001 | Sivuston mielekäs ulkonäkö | Ulkoasu | Suunnittelija/ohjelmoija | 
+| GENE002 | Sivuston helppo käyttöisyys | Käyttöliittymä | Sunnittelija/ohjelmoija | 
+| GENE003 | Tunnuskoodien jakelu | Kirjautuminen | Ylläpito | 
+| GENE004 | Asiakkaalla pääsy vain omaan arviointi osioon | Kirjautuminen | Ylläpito | 
+| GENE005 | Vastaavalla opettajalla pääsy kaikkiin arviointi osioihin | Kirjautuminen | Ylläpitö | 
 
 
 
@@ -92,11 +92,11 @@ Opinnäytetyön tekijän näkökulmasta.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Ohjeet aloitussivu | Sivusto | Ohjelmoija | 
-| REQ002 | navigointipalkki | Käyttöliittymä | Ohjelmoija | 
-| REQ003 | Tallennus mahdollisuus | Käyttöliittymä | Ohjelmoija | 
-| REQ004 | Valmiin raportin lähetys | Käyttöliittymä | Ohjelmoija | 
-| REQ005 | Raportin keskeytys ja nollaaminen | käyttöliittymä | Ohjelmoija | 
+| TVQ001 | Ohjeet aloitussivu | Sivusto | Ohjelmoija | 
+| TVQ002 | navigointipalkki | Käyttöliittymä | Ohjelmoija | 
+| TVQ003 | Tallennus mahdollisuus | Käyttöliittymä | Ohjelmoija | 
+| TVQ004 | Valmiin raportin lähetys | Käyttöliittymä | Ohjelmoija | 
+| TVQ005 | Raportin keskeytys ja nollaaminen | käyttöliittymä | Ohjelmoija | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -107,8 +107,8 @@ Opinnäytetyön tekijän näkökulmasta.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ006 | Lyhyet vasteajat | Suorituskyky | Server/ohjelmoija | 
-| REQ007 | Kevyt ja kompakti koodi | Suorituskyky | Ohjelmoija | 
+| PER006 | Lyhyet vasteajat | Suorituskyky | Server/ohjelmoija | 
+| PER007 | Kevyt ja kompakti koodi | Suorituskyky | Ohjelmoija | 
 
 
 ### Luotettavuus?
@@ -117,8 +117,8 @@ Opinnäytetyön tekijän näkökulmasta.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ008 | Automaattinen varmuuskopiointi | Luotettavuus | Server | 
-| REQ009 | Sisäänpääsy vain kirjautumalla | Luotettavuus | Ohjelmoija | 
+| HAN008 | Automaattinen varmuuskopiointi | Luotettavuus | Server | 
+| HAN009 | Sisäänpääsy vain kirjautumalla | Luotettavuus | Ohjelmoija | 
 
 
 
@@ -128,9 +128,9 @@ Opinnäytetyön tekijän näkökulmasta.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ010 | Yhteys ainoastaan https:llä | Tietoturva | ServerAdmin | 
-| REQ011 | Kirjautumisyritys rajoitus | Tietoturva | Ohjelmoija | 
-| REQ012 | Palvelimen palvelunestohyökkäysesto | Tietoturva | ServerAdmin | 
+| SEC010 | Yhteys ainoastaan https:llä | Tietoturva | ServerAdmin | 
+| SEC011 | Kirjautumisyritys rajoitus | Tietoturva | Ohjelmoija | 
+| SEC012 | Palvelimen palvelunestohyökkäysesto | Tietoturva | ServerAdmin | 
 
 
 
@@ -139,11 +139,11 @@ Opinnäytetyön tekijän näkökulmasta.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ013 | Toimivuus yleisimmillä selaimilla | Käytettävyys | Ohjelmoija | 
-| REQ014 | Skaalautuva käyttöliittymä | Käytettävyys | Ohjelmoija | 
-| REQ015 | Käyttöliittymässä helppo navigoida | Käytettävyys | Ohjelmoija | 
-| REQ016 | Värimaailma neutraali ja selkeä | Käytettävyys | Ohjelmoija | 
-| REQ017 | Päivitettävyys | Käytettävyys | Ylläpitäjä | 
+| USE013 | Toimivuus yleisimmillä selaimilla | Käytettävyys | Ohjelmoija | 
+| USE014 | Skaalautuva käyttöliittymä | Käytettävyys | Ohjelmoija | 
+| USE015 | Käyttöliittymässä helppo navigoida | Käytettävyys | Ohjelmoija | 
+| USE016 | Värimaailma neutraali ja selkeä | Käytettävyys | Ohjelmoija | 
+| USE017 | Päivitettävyys | Käytettävyys | Ylläpitäjä | 
 
 
 ## Palvelu MockUp-prototyyppi
