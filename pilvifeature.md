@@ -37,8 +37,8 @@ Kaikki arvioitavat työt löytyvät lukukelpoisena arviointi sivustolta.
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](Testitapaus1)   | Luoja |
-| [Testitapaus 2](Testitapaus2)   | Luoja |
+| [Testitapaus 1](Testitapaus1)   | Työn avaaminen toimii | Luoja
+| [Testitapaus 2](Testitapaus2)   | Avaaminen ei vaadi ohjelmaa | Luoja
 | [Testitapaus 3](Testitapaus3)   | Luoja |
 
 
