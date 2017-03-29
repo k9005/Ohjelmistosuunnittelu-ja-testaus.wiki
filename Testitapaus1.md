@@ -26,14 +26,13 @@ Testi on suunniteltu [Pilvifeaturen](https://github.com/k9005/Ohjelmistosuunnitt
 ### Testiaskeleet (Test Steps)
 
 
-Askel ja odotettu tulos
-
- 1. Klikkaa opinnäytetyön avaus linkkiä. 
- 2. Uusi sivu/välisivu aukeaa.
- 3. Opinnäytetyö näkyy tulleella sivulla. 
- 4. Opinnäytetyö on oikean tekijän tekemä. 
- 5. Kaikki muotoilut ja tekstit näkyvät samalla tavalla kuin alkuperäisessä versiossa.
-
+ 
+| Askel | Odotettu tulos  | 
+|:-: | :-:|
+|  1. Klikkaa opinnäytetyön avaus linkkiä  | Linkki toimii ja uusi sivu aukeaa | 
+|  2. Opinnäytetyötä selataan | Opinnäytetyö näkyy sivulla | 
+|  3. Opinnäytetyö on oikean tekijän tekemä | Oikea opinnäytetyö on avautunut | 
+|  4. Kaikki muotoilut ja tekstit näkyvät samalla tavalla kuin alkuperäisessä versiossa | Data ei ole korruptoitunut | 
  
 ### Huomioitava testin aikana
 
