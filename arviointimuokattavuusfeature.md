@@ -20,12 +20,12 @@ Jos joku arviojista "perseilee" tai ei muuten tee arviointia, voi koulutusvastaa
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Koulutusvastaava navigoi työhön missä haluaa tehdä muutoksia.
-* Jos arvioijaa vaihdetaan, vanhalta evätään pääsy työhön.
+* Opinnäytetyö poistuu palvelusta ylläpidon poistaessa sen.
+* Arvioijaa vaihtaessa, vanhalta evätään pääsy arvioitavaan työhön.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Vanhalta häviää pääsy työhön ja uusi saa pääsyn.
+* Vanhalta arvioijalta häviää oikeudet työhön ja uusi saa oikeudet.
 
 
 
