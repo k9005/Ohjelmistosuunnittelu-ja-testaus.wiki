@@ -158,7 +158,7 @@ Opinnäytetyön tekijän näkökulmasta.
 | Ominaisuus | 
 | :-: |
 | [Töiden löytyminen palvelusta](pilvifeature) |
-| [Arviointien lisäys/poisto](arviointimuokattavuus) |
+| [Arviointien lisäys/poisto](arviointimuokattavuusfeature) |
 | [Navigointi](Navifeature) |
 
 ## Julkaisun suunnitelma
