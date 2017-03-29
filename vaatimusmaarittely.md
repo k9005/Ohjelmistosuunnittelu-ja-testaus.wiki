@@ -37,17 +37,17 @@ Paperien pyörittely ja niiden kanssa sähläys alkoi olemaan liian vaivalloista
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-# [Kiinnostunut opettaja](profiili-1)
+[Kiinnostunut opettaja](profiili-1)
 
-# [Vastustava opettaja](profiili-2)
+[Vastustava opettaja](profiili-2)
 
-# [Hälläväliä oppilas](profiili-3)
+[Hälläväliä oppilas](profiili-3)
 
-### [Profiili 4](profiili-4)
+[Erinomainen oppilas](profiili-4)
 
-### [Profiili 5](profiili-5)
+[Metsuri yrityksen johtaja](profiili-5)
 
-### [Profiili 6](profiili-6)
+[Multimijonääri](profiili-6)
 
 
 ## Sidosryhmäkuva (Stakeholder map)
