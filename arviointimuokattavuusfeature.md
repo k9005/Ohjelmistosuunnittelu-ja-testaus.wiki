@@ -35,7 +35,7 @@ Jos joku arviojista "perseilee" tai ei muuten tee arviointia, voi koulutusvastaa
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1]()   |  |
+| [Testitapaus 5](testitapaus5)   | Opinnäytetöiden poistaminen onnistuu  | Luoja
 
 
 
