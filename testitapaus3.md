@@ -25,13 +25,11 @@ Testi on suunniteltu [Navifeaturen](https://github.com/k9005/Ohjelmistosuunnitte
 
 ### Testiaskeleet (Test Steps)
 
-
-Askel ja odotettu tulos
-
- 1. Etusivun jokainen linkki ja näppäin käydään läpi. 
- 2. Seuraavan sivun jokainen linkki ja näppäin käydään läpi.
- 3. Jatketaan kohtaa 2. niin kauan kun kaikki sivut ovat läpi käyty. 
- 
+| Askel | Odotettu tulos  | 
+|:-: | :-:|
+|  1. Etusivun jokainen linkki ja näppäin käydään läpi  | Linkit ja näppäimet avautuvat tai tekevät oikean toiminnon | 
+|  2. Seuraavan sivun jokainen linkki ja näppäin käydään läpi | Linkit ja näppäimet avautuvat tai tekevät oikean toiminnon | 
+|  3. Jatketaan kohtaa 2. niin kauan kun kaikki sivut ovat läpi käyty | Ongelmia tai virheitä ei tullut | 
 
  
 ### Huomioitava testin aikana
