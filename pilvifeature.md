@@ -27,10 +27,10 @@ Kaikki arvioitavat työt löytyvät lukukelpoisena arviointi sivustolta.
 
 * Sivu lataa työn kokonaan ennen näyttämistä.
 
+* Avaamiseen ei tarvita tiedostonkäsittely ohjelmia
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Avaamiseen ei tarvita tiedostonkäsittely ohjelmia
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
